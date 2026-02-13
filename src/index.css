@@ -1,0 +1,26 @@
+/* FILE: src/index.css */
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/inter/700.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply transition-colors duration-500;
+  }
+  body {
+    @apply font-sans antialiased;
+  }
+}
+
+/* Smooth gradient transitions for theme */
+html {
+  @apply bg-gradient-to-br from-slate-50 via-cyan-50/30 to-purple-50/30;
+}
+html.dark {
+  @apply bg-gradient-to-br from-slate-950 via-cyan-950/20 to-purple-950/20;
+}

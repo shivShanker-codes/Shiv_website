@@ -1,0 +1,1 @@
+import{j as s,m as t,b as d}from"./index-Bh22OzfC.js";function i({children:r,className:o,hover:a=!0}){return s.jsx(t.div,{className:d("rounded-3xl backdrop-blur-xl border border-white/20","bg-white/10 dark:bg-black/10","shadow-soft dark:shadow-soft-dark","p-6",o),whileHover:a?{scale:1.03,y:-4}:void 0,transition:{duration:.2},children:r})}export{i as G};
